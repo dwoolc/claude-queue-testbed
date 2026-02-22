@@ -8,7 +8,11 @@ def multiply(a, b):
     return a * b
 
 def divide(a, b):
-    return a / b    # bug: no zero-division guard
+    if b == 0:
+        return None
+    return a / b
 
 def average(numbers):
-    return sum(numbers) / len(numbers)  # bug: crashes on empty list
+    if not numbers:
+        return 0
+    return sum(numbers) / len(numbers)
